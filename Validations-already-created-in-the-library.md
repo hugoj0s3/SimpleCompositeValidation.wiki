@@ -17,6 +17,7 @@ CompositeValidation<Person> compositeValidation = new CompositeValidation<Person
                 .NotNull(nameof(Person.FirstName), x => x.FirstName, "First Name can't be null", 3);
 ```
 Parameters:
+
 ```nameof(Person.FirstName)```: Group Name in this case name of the property.
 
 ```x => x.FirstName```: Property to be validated.
