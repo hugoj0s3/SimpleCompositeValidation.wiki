@@ -9,13 +9,13 @@ Adding a validation that not accept null for the first name of a person.
 
 Adding using the shortcuts:
 ```csharp
-CompositeValidation<Person> compositeValidation = new CompositeValidation<Person>()
-    .NotNull(nameof(Person.FirstName), x => x.FirstName, "First Name can't be null", 3);
+CompositeValidation<Person> validations = new CompositeValidation<Person>()
+   .NotNull(nameof(Person.FirstName), x => x.FirstName, "First Name can't be null", 3);
 ```
 
 Traditional way:
 ```csharp
-CompositeValidation<Person> compositeValidation = new CompositeValidation<Person>()
+CompositeValidation<Person> validations = new CompositeValidation<Person>()
    .Add(new NullValidation(nameof(Person.FirstName), false, "First Name can't be null", 3), x => x.FirstName);
 ```
 
