@@ -5,7 +5,7 @@ Some validations already created and ready for you composite and use to validate
 ## NullValidation
 It validates if an object can or can not accept null. Following the example below, you will learn how to use the null validation.
 
-### Creating and adding a composite validation that not accept null for the first name of a person.
+Creating and adding a composite validation that not accept null for the first name of a person.
 Adding NullValidation that not accept null
 ```csharp
 CompositeValidation<Person> compositeValidation = new CompositeValidation<Person>()
