@@ -1,5 +1,3 @@
-# Getting started
-
 Lite and simple validation library based on composition. It aims to simplify the composition and reuse of validations logics. You create single and simple validations, and then you add those validations to validate an entire model.
 
 ## Validating a model:
