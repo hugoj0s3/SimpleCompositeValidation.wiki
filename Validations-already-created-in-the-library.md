@@ -1,5 +1,3 @@
-# Validations already created in the library
-
 Some validations already created and ready for you composite and use to validate a model.
 
 ## NullValidation
