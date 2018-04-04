@@ -16,6 +16,8 @@ CompositeValidation<Person> validations = new CompositeValidation<Person>()
 
 the example above shows how to add validation to the first name property that will raise a failure when it is null.
 
-```nameof(Person.FirstName)``` Group name of the validation, in this case, the name of the property.
+`nameof(Person.FirstName)`: Group name of the validation, in this case, the name of the property.
 
-`"{0} can't be null"` the format message in case of error. the {0} will be replaced by the group name.
+`"{0} can't be null"`: the message in case of error. the {0} will be replaced by the group name.
+
+`3`: the severity in case of failure.
