@@ -17,12 +17,12 @@ CompositeValidation<Person> validations = new CompositeValidation<Person>()
    .Add(new NullValidation(nameof(Person.FirstName), false, "First Name can't be null", 3), x => x.FirstName);
 ```
 
-Parameters:
+Parameters passed:
 
-```nameof(Person.FirstName)```: Group Name in this case name of the property.
+```nameof(Person.FirstName)```: Group Name, in this case, the name of the property.
 
 ```x => x.FirstName```: Property to be validated.
 
-```"First Name can't be null"```: Message that will be displayed in case of fail.
+```"First Name can't be null"```: Message in case of fail.
 
 ```3```: Severity of the fail.
