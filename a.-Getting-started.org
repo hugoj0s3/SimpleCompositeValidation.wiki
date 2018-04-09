@@ -22,7 +22,7 @@ if (!Validation.Update(person).IsValid)
 }
 ```
 
-** ## Creating a custom validation:
+** Creating a custom validation:
 ```csharp
 public class CustomValidation : Validation<Person>
 {
