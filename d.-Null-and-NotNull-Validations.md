@@ -8,7 +8,7 @@ CompositeValidation<Person> validations = new CompositeValidation<Person>()
 ```
 It will add a validation that doesn't accept null,
 
-## NotNull validations
+## Null validations
 ```csharp
 // {0} will be replaced by nameof(Person.FirstName)
 const string formatMessage = "{0} must be null";
