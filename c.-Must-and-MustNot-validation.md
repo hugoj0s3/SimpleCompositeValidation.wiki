@@ -6,7 +6,7 @@ static Func<DateTime, bool> rule = x => (x <= DateTime.Today);
 CompositeValidation<Person> validations = new CompositeValidation<Person>()
  .Must(nameof(Person.BirthDate), p => p.BirthDate, rule, failMessage);
 ```
-Adding a MustValidation object into validations.
+Adding a MustValidation object.
 
 ## Must not example:
 ```csharp
@@ -16,4 +16,4 @@ static Func<DateTime, bool> rule = x => (x > DateTime.Today);
 CompositeValidation<Person> validations = new CompositeValidation<Person>()
  .MustNot(nameof(Person.BirthDate), p => p.BirthDate, rule, failMessage);
 ```
-Adding a MustNotValidation object into validations.
+Adding a MustNotValidation object.
