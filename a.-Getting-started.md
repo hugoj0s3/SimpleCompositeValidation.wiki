@@ -20,7 +20,7 @@ Validating the model:
             {
                 IReadOnlyCollection<Failure> failures = Validation.Failures;
             }
-´´´
+```
 
 ## Creating a custom validation:
 ```csharp
