@@ -16,10 +16,10 @@ CompositeValidation<Person> Validation = new CompositeValidation<Person>()
 Validating the model:
 
 ```csharp
-            if (!Validation.Update(person).IsValid)
-            {
-                IReadOnlyCollection<Failure> failures = Validation.Failures;
-            }
+   if (!Validation.Update(person).IsValid)
+   {
+      IReadOnlyCollection<Failure> failures = Validation.Failures;
+   }
 ```
 
 ## Creating a custom validation:
