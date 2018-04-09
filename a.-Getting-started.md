@@ -2,15 +2,15 @@ Lite and simple validation library based on composition. It aims to simplify the
 
 ## Compositing validation:
 ```csharp
-     CompositeValidation<Person> Validation = new CompositeValidation<Person>()
-                .NotNull(nameof(Person.FirstName), x => x.FirstName) 
-                .MinimumLength(nameof(Person.FirstName), x => x.FirstName, 3) 
-                .MaximumLength(nameof(Person.FirstName), x => x.FirstName, 10) 
-                .Email(nameof(Person.Email), x => x.Email) 
-                .RegEx(nameof(Person.Phone), x => x.Phone, @"^[0-9\-\+]{9,15}$") 
-                .MustNot(nameof(Person.BirthDate), x => x.BirthDate, x => x.Year < 1850) 
-                .Must(nameof(Person.BirthDate), x => x.BirthDate, x => x < DateTime.Now) 
-                .Add(new CustomValidation(nameof(Person)), x => x);        
+CompositeValidation<Person> Validation = new CompositeValidation<Person>()
+       .NotNull(nameof(Person.FirstName), x => x.FirstName) 
+       .MinimumLength(nameof(Person.FirstName), x => x.FirstName, 3) 
+       .MaximumLength(nameof(Person.FirstName), x => x.FirstName, 10) 
+       .Email(nameof(Person.Email), x => x.Email) 
+       .RegEx(nameof(Person.Phone), x => x.Phone, @"^[0-9\-\+]{9,15}$") 
+       .MustNot(nameof(Person.BirthDate), x => x.BirthDate, x => x.Year < 1850) 
+       .Must(nameof(Person.BirthDate), x => x.BirthDate, x => x < DateTime.Now) 
+       .Add(new CustomValidation(nameof(Person)), x => x);        
 ```
 
 Validating the model:
