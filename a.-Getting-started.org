@@ -1,6 +1,6 @@
 Lite and simple validation library based on composition. It aims to simplify the composition and reuse of validations logics. You create single and simple validations, and then you add those validations to validate an entire model.
 
-## Compositing validation:
+** Compositing validation:
 ```csharp
 CompositeValidation<Person> Validation = new CompositeValidation<Person>()
        .NotNull(nameof(Person.FirstName), x => x.FirstName) 
@@ -13,7 +13,7 @@ CompositeValidation<Person> Validation = new CompositeValidation<Person>()
        .Add(new CustomValidation(nameof(Person)), x => x);        
 ```
 
-## Validating the model:
+** Validating the model:
 
 ```csharp
 if (!Validation.Update(person).IsValid)
@@ -22,7 +22,7 @@ if (!Validation.Update(person).IsValid)
 }
 ```
 
-## Creating a custom validation:
+** ## Creating a custom validation:
 ```csharp
 public class CustomValidation : Validation<Person>
 {
