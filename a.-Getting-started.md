@@ -1,6 +1,6 @@
 Lite and simple validation library based on composition. It aims to simplify the composition and reuse of validations logics. You create single and simple validations, and then you add those validations to validate an entire model.
 
-## Validating a model:
+## Compositing validation:
 ```csharp
      CompositeValidation<Person> Validation = new CompositeValidation<Person>()
                 .NotNull(nameof(Person.FirstName), x => x.FirstName) 
@@ -10,13 +10,17 @@ Lite and simple validation library based on composition. It aims to simplify the
                 .RegEx(nameof(Person.Phone), x => x.Phone, @"^[0-9\-\+]{9,15}$") 
                 .MustNot(nameof(Person.BirthDate), x => x.BirthDate, x => x.Year < 1850) 
                 .Must(nameof(Person.BirthDate), x => x.BirthDate, x => x < DateTime.Now) 
-                .Add(new CustomValidation(nameof(Person)), x => x); 
+                .Add(new CustomValidation(nameof(Person)), x => x);        
+```
 
+Validating the model:
+
+```csharp
             if (!Validation.Update(person).IsValid)
             {
                 IReadOnlyCollection<Failure> failures = Validation.Failures;
             }
-```
+´´´
 
 ## Creating a custom validation:
 ```csharp
