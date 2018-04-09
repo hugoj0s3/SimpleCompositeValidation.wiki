@@ -13,13 +13,13 @@ CompositeValidation<Person> Validation = new CompositeValidation<Person>()
        .Add(new CustomValidation(nameof(Person)), x => x);        
 ```
 
-Validating the model:
+## Validating the model:
 
 ```csharp
-   if (!Validation.Update(person).IsValid)
-   {
-      IReadOnlyCollection<Failure> failures = Validation.Failures;
-   }
+if (!Validation.Update(person).IsValid)
+{
+   IReadOnlyCollection<Failure> failures = Validation.Failures;
+}
 ```
 
 ## Creating a custom validation:
