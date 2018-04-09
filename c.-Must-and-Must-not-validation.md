@@ -1,8 +1,8 @@
 Must example:
 ```csharp
-const string message = "were you born tomorrow ?";
+const string failMessage = "were you born tomorrow ?";
 static Func<DateTime, bool> rule = x => (x <= DateTime.Today);
 
 CompositeValidation<Person> validations = new CompositeValidation<Person>()
-  .Must(nameof(Person.BirthDate), p => p.BirthDate, rule, message);
+ .Must(nameof(Person.BirthDate), p => p.BirthDate, rule, failMessage);
 ```
