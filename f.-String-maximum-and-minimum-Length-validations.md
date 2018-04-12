@@ -1,4 +1,4 @@
-Adding StringMinimumLengthValidation and StringMaximumLengthValidation. In this example the first name must have at least 3 characters and can not have more than 100 characters.
+Adding StringMinimumLengthValidation and StringMaximumLengthValidation. In this example below the first name must have at least 3 characters and can not have more than 100 characters.
 
 ```csharp
 const string minumumFormatMessage = "{0} must have at least {1} characters";
