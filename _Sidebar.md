@@ -1,1 +1,1 @@
-* [Getting started](/wiki/1.-Getting-started)
+* [Getting started](~wiki/1.-Getting-started)
