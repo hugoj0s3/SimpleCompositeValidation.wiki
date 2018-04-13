@@ -1,1 +1,1 @@
-* [Getting started](1. Getting started)
+* [Getting started](https://github.com/hugoj0s3/SimpleCompositeValidation/wiki/1.-Getting-started)
