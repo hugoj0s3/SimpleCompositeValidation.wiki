@@ -7,5 +7,5 @@
   * [2.5. String maximum and minimum Length validations](2.5.-String-maximum-and-minimum-Length-validations)
   * [2.6. Email validations](2.6.-Email-validations)
   * [2.7. Not empty collections](2.7.-Not-empty-collections)
-  * [2.8. Minimum and Maximum size collections](2.8.-Minimum-and-Maximum-size-collections)
+  * [2.8. Minimum and Maximum size collections](2.8.-Minimum-and-maximum-size-collections)
 
