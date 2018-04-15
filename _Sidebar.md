@@ -8,4 +8,5 @@
   * [2.6. Email validations](2.6.-Email-validations)
   * [2.7. Not empty collections](2.7.-Not-empty-collections)
   * [2.8. Minimum and Maximum size collections](2.8.-Minimum-and-maximum-size-collections)
+  * [2.9. Adding a custom validation](2.9.-Adding-a-custom-validation)
 
