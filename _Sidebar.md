@@ -11,4 +11,4 @@
   * [2.9. Adding a custom validation](2.9.-Adding-a-custom-validation)
 * [3. Updating failure list](3.-Updating-failure-list) 
 * [4. Creating custom validations](4.-Creating-custom-validation) 
-
+* [5. Summary Message](4.-Summary Message) 
